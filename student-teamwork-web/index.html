@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniTeam - Quản lý làm việc nhóm sinh viên</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="landing" class="landing">
+    <header class="site-header">
+      <a class="brand" href="#landing" aria-label="UniTeam">
+        <span class="brand-mark">U</span>
+        <span>UniTeam</span>
+      </a>
+      <nav class="site-nav" aria-label="Điều hướng trang chủ">
+        <a href="#features">Tính năng</a>
+        <a href="#about">Về chúng tôi</a>
+        <a href="#guide">Hướng dẫn</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn ghost" data-open-auth="login">Đăng nhập</button>
+        <button class="btn primary" data-open-auth="register">Đăng ký</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Làm việc nhóm gọn gàng hơn</p>
+          <h1>Quản lý project học tập rõ ràng, đúng deadline, dễ phối hợp.</h1>
+          <p>UniTeam giúp sinh viên tạo workspace theo môn học, chia task, theo dõi tiến độ và đánh giá đóng góp trong một nơi duy nhất.</p>
+          <div class="hero-actions">
+            <button class="btn primary large" data-open-auth="register">Bắt đầu miễn phí</button>
+            <button class="btn soft large" data-open-auth="login">Vào dashboard</button>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero-students.png" alt="Nhóm sinh viên cùng làm việc quanh laptop">
+        </div>
+      </section>
+
+      <section id="features" class="feature-band">
+        <article>
+          <span class="icon">K</span>
+          <h2>Kanban trực quan</h2>
+          <p>Kéo thả task qua Cần làm, Đang làm, Hoàn thành.</p>
+        </article>
+        <article>
+          <span class="icon">D</span>
+          <h2>Nhắc deadline</h2>
+          <p>Đánh dấu việc sắp hết hạn và việc trễ hạn để nhóm xử lý sớm.</p>
+        </article>
+        <article>
+          <span class="icon">T</span>
+          <h2>Thống kê đóng góp</h2>
+          <p>Theo dõi số việc, tiến độ và mức độ hoàn thành của từng thành viên.</p>
+        </article>
+        <article>
+          <span class="icon">M</span>
+          <h2>Thành viên linh hoạt</h2>
+          <p>Mời bạn bằng mã nhóm, đổi vai trò và phân quyền nhanh.</p>
+        </article>
+      </section>
+
+      <section id="about" class="text-band">
+        <h2>Dành cho sinh viên đại học</h2>
+        <p>Sản phẩm tối ưu cho nhóm làm bài tập, thuyết trình, đồ án, nghiên cứu và các project ngắn hạn theo môn học.</p>
+      </section>
+
+      <section id="guide" class="text-band muted">
+        <h2>Quy trình sử dụng</h2>
+        <p>Tạo workspace, mời thành viên, chia việc, cập nhật trạng thái, xem lịch deadline và tổng kết đóng góp.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Nhóm phát triển UniTeam</span>
+      <span>Email: support@uniteam.edu.vn</span>
+      <span>Fanpage: UniTeam Student</span>
+    </footer>
+  </div>
+
+  <div id="app" class="app hidden" aria-live="polite">
+    <aside class="sidebar">
+      <a class="brand app-brand" href="#dashboard" data-view="dashboard">
+        <span class="brand-mark">U</span>
+        <span>UniTeam</span>
+      </a>
+      <nav class="side-nav" aria-label="Điều hướng ứng dụng">
+        <button data-view="dashboard" class="active">Tổng quan</button>
+        <button data-view="workspace">Workspace</button>
+        <button data-view="calendar">Lịch nhóm</button>
+        <button data-view="members">Thành viên</button>
+        <button data-view="analytics">Báo cáo</button>
+        <button data-view="profile">Tài khoản</button>
+      </nav>
+      <div class="workspace-list">
+        <p>Workspace</p>
+        <div id="workspaceLinks"></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <p class="eyebrow">Xin chào</p>
+          <h1 id="pageTitle">Tổng quan cá nhân</h1>
+        </div>
+        <div class="top-actions">
+          <button id="notificationBtn" class="icon-btn notification-btn" title="Thông báo">!<span id="notificationCount" class="badge hidden">0</span></button>
+          <img id="userAvatar" class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Crect width='96' height='96' rx='48' fill='%23176b87'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='Arial' font-size='28' font-weight='700' fill='white'%3EUT%3C/text%3E%3C/svg%3E" alt="Avatar">
+        </div>
+        <div id="notificationMenu" class="dropdown hidden"></div>
+      </div>
+
+      <section id="dashboardView" class="view active">
+        <div class="quick-actions">
+          <button class="btn primary" id="newWorkspaceBtn">+ Workspace mới</button>
+          <button class="btn soft" id="joinWorkspaceBtn">Tham gia bằng mã</button>
+        </div>
+        <div class="stats-grid" id="personalStats"></div>
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Nhiệm vụ cá nhân</h2>
+            <input id="myTaskSearch" type="search" placeholder="Tìm task...">
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Task</th><th>Nhóm môn học</th><th>Ưu tiên</th><th>Deadline</th><th>Trạng thái</th></tr>
+              </thead>
+              <tbody id="myTasksBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section id="workspaceView" class="view">
+        <div class="workspace-header">
+          <div>
+            <p class="eyebrow">Không gian làm việc</p>
+            <h2 id="workspaceName"></h2>
+          </div>
+          <div class="workspace-tools">
+            <div id="memberAvatars" class="avatar-stack"></div>
+            <button class="btn primary" id="addTaskBtn">+ Task</button>
+            <button class="btn soft" id="inviteBtn">+ Mời bạn</button>
+            <button class="btn ghost" id="editWorkspaceBtn">Sửa</button>
+            <button class="btn ghost danger" id="deleteWorkspaceBtn">Xóa</button>
+            <button class="btn ghost" data-view="analytics">Báo cáo</button>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input id="taskSearch" type="search" placeholder="Tìm tên task">
+          <select id="priorityFilter">
+            <option value="all">Tất cả ưu tiên</option>
+            <option value="Cao">Cao</option>
+            <option value="Trung bình">Trung bình</option>
+            <option value="Thấp">Thấp</option>
+          </select>
+          <select id="assigneeFilter"></select>
+        </div>
+        <div id="kanban" class="kanban"></div>
+      </section>
+
+      <section id="calendarView" class="view">
+        <div class="calendar-head">
+          <div class="month-controls">
+            <button class="icon-btn" id="prevMonth" title="Tháng trước">&lt;</button>
+            <h2 id="calendarTitle"></h2>
+            <button class="icon-btn" id="nextMonth" title="Tháng sau">&gt;</button>
+          </div>
+          <div class="segmented" id="calendarMode">
+            <button class="active" data-mode="month">Tháng</button>
+            <button data-mode="week">Tuần</button>
+            <button data-mode="day">Ngày</button>
+          </div>
+          <select id="calendarMemberFilter"></select>
+        </div>
+        <div id="calendarGrid" class="calendar-grid"></div>
+      </section>
+
+      <section id="membersView" class="view">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Quản lý thành viên</h2>
+            <div class="panel-actions">
+              <input id="memberSearch" type="search" placeholder="Tìm tên hoặc MSSV">
+              <button class="btn primary" id="addMemberBtn">+ Thành viên</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Thành viên</th><th>MSSV</th><th>Vai trò</th><th>Hành động</th></tr>
+              </thead>
+              <tbody id="membersBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section id="analyticsView" class="view">
+        <div class="analytics-grid">
+          <section class="panel chart-panel">
+            <h2>Tiến độ tổng thể</h2>
+            <div class="donut" id="donutChart"><span id="donePercent"></span></div>
+            <div id="healthSummary" class="summary-list"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Hiệu suất cá nhân</h2>
+              <button class="btn soft" id="exportReportBtn">Xuất CSV</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Thành viên</th><th>Hoàn thành</th><th>Đóng góp</th><th>Peer Review</th></tr>
+                </thead>
+                <tbody id="analyticsBody"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="profileView" class="view">
+        <section class="panel profile-panel">
+          <h2>Thông tin cá nhân</h2>
+          <form id="profileForm" class="profile-form">
+            <div class="avatar-editor">
+              <img id="avatarPreview" class="avatar large-avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Crect width='96' height='96' rx='48' fill='%23176b87'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='Arial' font-size='28' font-weight='700' fill='white'%3EUT%3C/text%3E%3C/svg%3E" alt="Ảnh đại diện hiện tại">
+              <label>Đổi ảnh đại diện<input type="file" name="avatar" accept="image/*"></label>
+            </div>
+            <label>Họ tên<input name="name" value="Nguyễn Minh Anh"></label>
+            <label>Email<input name="email" value="minhanh@student.edu.vn"></label>
+            <label>Trường<input name="school" value="PTIT"></label>
+            <label>Chuyên ngành<input name="major" value="Công nghệ phần mềm"></label>
+            <label>Mã sinh viên<input name="studentId" value="B23DCCN299"></label>
+            <label>Mật khẩu cũ<input type="password" name="oldPassword"></label>
+            <label>Mật khẩu mới<input type="password" name="newPassword"></label>
+            <label>Nhập lại mật khẩu mới<input type="password" name="confirmPassword"></label>
+            <button class="btn primary" type="submit">Lưu thay đổi</button>
+            <button class="btn soft" type="button" id="resetDemoBtn">Khôi phục dữ liệu mẫu</button>
+            <button class="btn ghost" type="button" id="logoutBtn">Đăng xuất</button>
+          </form>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="authDialog">
+    <form method="dialog" class="modal">
+      <button class="close" type="button" value="cancel" aria-label="Đóng">x</button>
+      <h2 id="authTitle"></h2>
+      <div id="authBody"></div>
+    </form>
+  </dialog>
+
+  <dialog id="taskDialog">
+    <form method="dialog" class="modal wide" id="taskForm">
+      <button class="close" type="button" value="cancel" aria-label="Đóng">x</button>
+      <h2>Chi tiết công việc</h2>
+      <input type="hidden" name="taskId">
+      <label>Tên task<input name="title" required></label>
+      <label>Mô tả<textarea name="description" rows="3"></textarea></label>
+      <div class="form-grid">
+        <label>Người phụ trách<select name="assignee"></select></label>
+        <label>Deadline<input type="datetime-local" name="deadline"></label>
+        <label>Ưu tiên<select name="priority"><option>Thấp</option><option>Trung bình</option><option>Cao</option></select></label>
+        <label>Trạng thái<select name="status"><option>todo</option><option>doing</option><option>done</option></select></label>
+      </div>
+      <div class="attachment-grid">
+        <label>Link đính kèm<input name="attachment" placeholder="https://drive.google.com/..."></label>
+        <label>Tải file nhỏ<input type="file" name="attachmentFile"></label>
+      </div>
+      <div id="attachmentPreview" class="attachment-preview"></div>
+      <label>Bình luận<textarea name="comment" rows="2"></textarea></label>
+      <div id="commentList" class="comment-list"></div>
+      <div class="modal-actions">
+        <button class="btn primary" type="submit">Lưu task</button>
+        <button class="btn ghost danger" id="deleteTaskBtn" type="button">Xóa task</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="simpleDialog">
+    <form method="dialog" class="modal" id="simpleForm">
+      <button class="close" type="button" value="cancel" aria-label="Đóng">x</button>
+      <h2 id="simpleTitle"></h2>
+      <div id="simpleBody"></div>
+      <button class="btn primary" id="simpleSubmit" type="submit">Xác nhận</button>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,383 @@
+﻿Nội dung 1: Xác định mục tiêu đề tài, phân tích đối tượng của sản phẩm
+* Mục tiêu đề tài: Vì sao lại chọn đề tài này? Mục đích của đề tài này là gì?
+* Phân tích đối tượng của sản phẩm: Sản phẩm hướng đến đối tượng sinh viên, phân tích đối tượng này (nhu cầu, mong muốn được giải quyết khi làm việc nhóm)
+Nội dung 2: Xác định mong muốn đổi tượng hoặc vấn đề website cần giải quyết, xác định chức năng của website
+* Vấn đề website cần giải quyết (dựa vào mong muốn và nhu cầu của đối tượng mà khai thác)
+* Xác định chức năng website (dựa vào mong muốn đối tượng và phần vấn đề cần giải quyết)
+VD: chức năng Tạo chủ đề việc nhóm, Thống kê thành viên tham gia, Phân chia nhiệm vụ thành viên, Tự động nhắc nhở deadline,...
+Nội dung 3: Xác định các chức năng của website, mô tả website chi tiết và các chức năng chi tiết
+* Mô tả website chi tiết: Thống kê website có bao nhiêu trang, mỗi trang có chức năng gì, hoạt động như thế nào.
+* Nâng cao: Hãy vẽ sơ đồ mối liên kết giữa các chức năng (không bắt buộc, nhưng mà có thì tốt) 
+NỘI DUNG 1
+ I. XÁC ĐỊNH MỤC TIÊU ĐỀ TÀI VÀ PHÂN TÍCH ĐỐI TƯỢNG CỦA SẢN PHẨM
+1. Xác định mục tiêu đề tài
+1.1. Đề tài
+“Thiết kế website hỗ trợ quản lý và làm việc nhóm dành cho sinh viên”
+1.2. Lý do chọn đề tài
+Trong môi trường đại học hiện nay, sinh viên thường xuyên phải thực hiện các bài tập nhóm, thuyết trình, đồ án và nhiều dự án học tập thuộc các môn học khác nhau. Tuy nhiên, quá trình làm việc nhóm vẫn còn tồn tại nhiều khó khăn như:
+-Phân chia công việc chưa rõ ràng
+-Khó theo dõi tiến độ thực hiện
+-Quên deadline
+-Thiếu sự phối hợp giữa các thành viên
+-Thông tin trao đổi bị phân tán trên nhiều nền tảng khác nhau như Messenger, Google Drive hoặc Google Sheets.
+Bên cạnh đó, sinh viên thường phải thực hiện nhiều project cùng lúc với các thành viên khác nhau theo từng môn học. Điều này khiến việc quản lý công việc nhóm trở nên khó khăn và thiếu tính đồng bộ.
+Nhận thấy những vấn đề trên, nhóm quyết định lựa chọn đề tài “Thiết kế website hỗ trợ quản lý và làm việc nhóm dành cho sinh viên” nhằm xây dựng một nền tảng hỗ trợ quản lý project học tập tập trung, trực quan và phù hợp với nhu cầu làm việc nhóm của sinh viên đại học.
+1.3. Mục tiêu tổng quát
+Xây dựng một website hỗ trợ sinh viên quản lý công việc nhóm hiệu quả, giúp các thành viên dễ dàng trao đổi, phân công nhiệm vụ và theo dõi tiến độ thực hiện dự án.
+1.4. Mục đích dự án
+-Hỗ trợ các nhóm học tập quản lý và phối hợp công việc hiệu quả hơn trong quá trình làm bài tập nhóm hoặc thực hiện dự án.
+-Tạo môi trường làm việc trực quan, giúp các thành viên dễ dàng theo dõi nhiệm vụ và tiến độ chung của nhóm.
+-Hạn chế tình trạng quản lý công việc rời rạc, thiếu cập nhật hoặc chồng chéo khi sử dụng các công cụ thủ công như Google Sheets.
+-Nâng cao tinh thần trách nhiệm và khả năng phối hợp giữa các thành viên trong nhóm.
+-Giúp sinh viên hình thành kỹ năng quản lý công việc và làm việc nhóm chuyên nghiệp hơn.
+1.5. Mục tiêu cụ thể
+-Hỗ trợ phân chia nhiệm vụ rõ ràng cho từng thành viên trong nhóm.
+-Cho phép theo dõi tiến độ công việc và quản lý deadline theo từng dự án.
+-Giúp thành viên dễ dàng cập nhật trạng thái công việc cá nhân.
+-Tích hợp thông báo nhắc nhở deadline và công việc cần thực hiện.
+-Hỗ trợ tạo nhiều project thuộc các môn học khác nhau.
+-Cho phép tạo nhóm linh hoạt và thay đổi thành viên theo từng dự án.
+-Thiết kế giao diện thân thiện, trực quan và dễ sử dụng đối với sinh viên.
+-Tăng hiệu quả làm việc nhóm thông qua việc quản lý tập trung và minh bạch hơn.
+2. Phân tích đối tượng của sản phẩm
+2.1. Đối tượng sử dụng chính
+Sản phẩm hướng đến đối tượng chính là sinh viên đại học và cao đẳng trong độ tuổi từ 18–24 tuổi. Đây là nhóm người thường xuyên tham gia các hoạt động học tập theo nhóm như: bài tập nhóm, thuyết trình, đồ án, nghiên cứu, các dự án học tập.
+Sinh viên là đối tượng có nhu cầu cao trong việc quản lý công việc và phối hợp nhóm do thường phải thực hiện nhiều môn học và nhiều project cùng lúc.
+2.2. Nhu cầu của người dùng
+a. Quản lý công việc rõ ràng
+Sinh viên thường gặp khó khăn trong việc:
+-Phân chia nhiệm vụ
+-Theo dõi ai đang thực hiện công việc nào
+-Kiểm soát tiến độ thực hiện dự án
+Vì vậy, website cần hỗ trợ các chức năng:
+-Tạo task
+-Phân công nhiệm vụ cho từng thành viên
+-Cập nhật trạng thái công việc
+-Theo dõi tiến độ thực hiện
+b. Theo dõi deadline
+Nhiều nhóm thường gặp tình trạng:
+-Quên hạn nộp bài
+-Làm việc sát deadline
+-Thiếu sự nhắc nhở về tiến độ
+Do đó, sản phẩm cần:
+-Hiển thị thời gian hoàn thành công việc
+-Thông báo deadline
+-Hỗ trợ quản lý lịch làm việc nhóm.
+c. Tăng khả năng giao tiếp và phối hợp nhóm
+Trong quá trình làm việc nhóm, các thành viên thường:
+-Trao đổi thông tin rời rạc qua nhiều ứng dụng khác nhau
+-Khó cập nhật thông tin chung của nhóm
+Website giúp:
+-Tập trung thông tin trên cùng một nền tảng
+-Hỗ trợ trao đổi công việc
+-Cập nhật tiến độ nhanh chóng giữa các thành viên
+d. Giao diện đơn giản, dễ sử dụng
+Đối tượng sinh viên ưu tiên:
+-Thao tác nhanh
+-Giao diện dễ nhìn
+-Không quá phức tạp khi sử dụng
+Vì vậy, sản phẩm hướng đến:
+-Thiết kế hiện đại
+-Bố cục rõ ràng
+-Màu sắc trẻ trung
+-Phù hợp với thói quen sử dụng công nghệ của sinh viên
+e. Thói quen sử dụng công nghệ
+Sinh viên thường sử dụng laptop và điện thoại để học tập, trao đổi và làm việc nhóm. Vì vậy, website cần được thiết kế tương thích với nhiều thiết bị nhằm tạo sự thuận tiện trong quá trình sử dụng.
+2.3. Đặc điểm đặc trưng của sinh viên đại học khi làm việc nhóm
+Khác với học sinh phổ thông hoặc môi trường doanh nghiệp, sinh viên đại học thường phải thực hiện nhiều dự án thuộc các môn học khác nhau trong cùng một thời điểm. Mỗi môn học lại có hình thức và cách làm việc khác nhau như:
+-Thuyết trình
+-Thiết kế
+-Lập trình
+-Nghiên cứu
+-Truyền thông
+-Tổ chức sự kiện
+Vì vậy, website cần có tính linh hoạt cao và không giới hạn theo một khuôn mẫu cố định. Sản phẩm cho phép:
+-Tạo project tự do theo từng môn học
+-Tùy chỉnh nội dung công việc
+-Tạo nhóm linh hoạt
+-Phân chia nhiệm vụ theo từng dự án khác nhau
+Ngoài ra, thành viên nhóm ở đại học thường thay đổi theo từng môn học nên website cũng cần hỗ trợ:
+-Tạo nhóm nhanh
+-Thay đổi thành viên linh hoạt
+-Theo dõi mức độ đóng góp của từng cá nhân
+Mặc dù website có thể được sử dụng cho nhiều mục đích khác nhau, sản phẩm vẫn được tối ưu chủ yếu cho môi trường học tập đại học thông qua:
+-Quản lý project học tập
+-Theo dõi deadline bài tập và thuyết trình
+-Hỗ trợ làm việc nhóm linh hoạt giữa sinh viên
+Đây cũng là đặc điểm nhận diện (signature) giúp sản phẩm phù hợp với nhu cầu làm việc nhóm của sinh viên đại học.
+3. Giá trị sản phẩm mang lại
+Sản phẩm hướng đến các giá trị:
+-Nâng cao hiệu quả làm việc nhóm,
+-Tiết kiệm thời gian quản lý công việc,
+-Tăng tính chủ động và trách nhiệm của từng thành viên,
+-Hỗ trợ sinh viên hình thành kỹ năng làm việc nhóm chuyên nghiệp,
+-Giúp việc quản lý project học tập trở nên thuận tiện và khoa học hơn.
+Từ những nhu cầu và đặc điểm trên, website được xây dựng với định hướng trở thành một công cụ hỗ trợ quản lý project học tập linh hoạt, trực quan và phù hợp với môi trường làm việc nhóm của sinh viên đại học.
+
+
+
+
+NỘI DUNG 2
+1. Xác định Đối tượng mục tiêu và Mong muốn của họ
+Trước khi xây dựng website, bạn cần biết chính xác mình đang phục vụ ai. Thông thường, dòng sản phẩm này sẽ hướng tới 2 nhóm đối tượng chính:
+Nhóm: Sinh viên
+* Đặc điểm: Làm việc nhóm theo môn học, thời gian ngắn hạn, kỹ năng quản lý thời gian chưa cao, dễ bị phân tán.
+* Mong muốn:
+   * Có một nơi rõ ràng để biết ai làm việc gì.
+   * Không bị quên deadline bài tập.
+   * Quy trình làm việc đơn giản, trực quan, không quá phức tạp như các công cụ doanh nghiệp (như Jira, Asana).
+2. Vấn đề Website cần giải quyết (những lỗi mà người dùng hay mắc phải)
+Từ những mong muốn trên, website của bạn sẽ tập trung giải quyết các "nỗi đau" thực tế sau:
+* Tình trạng thiếu tinh thần trách nhiệm chung : Trong làm việc nhóm, nếu không phân chia rõ ràng, các thành viên thường đùn đẩy trách nhiệm hoặc không biết mình phải làm gì tiếp theo.
+* Trễ deadline diện rộng: Thành viên quên lịch, lỡ hạn chót do chưa có phương tiện phù hợp để nhắc nhở tập trung (thường chỉ nhắc qua tin nhắn chat dễ bị trôi).
+* Mất cân bằng khối lượng công việc: Trưởng nhóm không nắm được ai đang ôm quá nhiều việc, ai đang rảnh rỗi, dẫn đến phân phối việc không đều và gây ức chế nội bộ.
+* Thông tin bị phân tán: Tài liệu, file thiết kế, link báo cáo bị rải rác ở khắp nơi (Zalo, Messenger, Email, Google Drive), gây mất thời gian tìm kiếm.
+* Thiếu cơ sở đánh giá: Khi kết thúc dự án/môn học, trưởng nhóm khó đánh giá công tâm mức độ đóng góp của từng thành viên vì thiếu số liệu thống kê.
+
+
+
+
+
+3. Xác định Chức năng của Website
+Để giải quyết trọn vẹn các vấn đề trên, website cần được thiết kế với các nhóm chức năng cốt lõi sau:
+A. Nhóm chức năng Quản lý Không gian làm việc & Thành viên
+* Tạo Không gian làm việc (Workspace/Project): Cho phép tạo các dự án hoặc môn học riêng biệt.
+* Mời thành viên: Thêm thành viên vào nhóm qua Email hoặc Link liên kết, phân quyền (Trưởng nhóm, Thành viên, Khách).
+B. Nhóm chức năng Quản lý & Phân chia Công việc (Core Features)
+* Tạo chủ đề/Nhiệm vụ (Task Management): Tạo các công việc nhỏ, viết mô tả, đính kèm file tài liệu liên quan.
+* Giao việc (Assignee): Gắn tên thành viên chịu trách nhiệm chính cho từng nhiệm vụ (giải quyết vấn đề đùn đẩy việc).
+* Giao diện trực quan (Kanban Board/Gantt Chart): Kéo thả công việc theo các trạng thái: Cần làm (To-do) -> Đang làm (In Progress) -> Hoàn thành (Done) để ai nhìn vào cũng hiểu tiến độ chung.
+C. Nhóm chức năng Giám sát & Nhắc nhở tự động
+* Cài đặt Deadline: Đặt ngày giờ cụ thể cho từng nhiệm vụ.
+* Tự động nhắc nhở (Automated Notifications): Hệ thống tự động gửi thông báo (qua Web Notification, Email) trước deadline 1 ngày, 2 tiếng hoặc khi người dùng trễ hạn deadline.
+D. Nhóm chức năng Thống kê & Đánh giá (Analytics)
+* Thống kê hiệu suất thành viên: Biểu đồ thể hiện số lượng công việc mỗi người đã nhận, số việc đã hoàn thành đúng hạn, số việc bị trễ.
+* Báo cáo tiến độ dự án: Biểu đồ phần trăm (%) tổng thể dự án đã hoàn thành để trưởng nhóm có giải pháp can thiệp kịp thời nếu dự án bị chậm tiến độ.
+4. Chức năng Mở rộng trong Tương lai
+Để nâng cao tính cạnh tranh, tối ưu hóa trải nghiệm người dùng, hệ thống định hướng phát triển các tính năng mở rộng sau:
+* Tích hợp Chatbot hỗ trợ nhóm: Trợ lý ảo hoạt động 24/7 ngay trong không gian làm việc, hỗ trợ giải đáp nhanh các câu hỏi thường gặp (FAQ), tóm tắt biên bản cuộc họp nhóm hoặc tìm kiếm nhanh các tài liệu đã lưu trữ.
+* Chấm điểm mức độ đóng góp tự động: Hệ thống tự động tính toán điểm số đóng góp dựa trên các chỉ số thực tế (số lượng nhiệm vụ hoàn thành, tỷ lệ đúng hạn, độ khó của công việc). Tính năng này cung cấp cơ sở dữ liệu khách quan cho giảng viên hoặc quản lý khi đánh giá thành viên.
+* Tích hợp Họp video trực tuyến (Online Video Conferencing): Tích hợp trực tiếp công cụ gọi video (tương tự Zoom/Google Meet) vào website, giúp các thành viên có thể họp nhóm, chia sẻ màn hình và thảo luận ngay lập tức mà không cần chuyển sang ứng dụng khác.
+* Phát triển Ứng dụng Mobile (Android/iOS): Xây dựng phiên bản di động đồng bộ dữ liệu thời gian thực (Real-time tracking), giúp người dùng cập nhật tiến độ, nhận thông báo nhắc nhở và tương tác với nhóm mọi lúc mọi nơi.
+
+
+5. Kết luận
+Website quản lý làm việc nhóm được nghiên cứu và xây dựng nhằm giải quyết triệt để các vấn đề phổ biến và nhức nhối trong quá trình học tập, làm việc tập thể hiện nay như: quên deadline, phân chia công việc không rõ ràng và khó khăn trong việc giám sát tiến độ tổng thể. Bằng việc cung cấp một không gian số tập trung, trực quan kết hợp với các giải pháp công nghệ tự động, hệ thống không chỉ giúp tăng cường sợi dây liên kết giữa các thành viên mà còn nâng cao hiệu suất cộng tác, tối ưu hóa quy trình quản trị công việc. Đây sẽ là công cụ hỗ trợ đắc lực giúp các đội nhóm vận hành một cách khoa học, chuyên nghiệp và đạt được kết quả mục tiêu tốt nhất.
+
+
+NỘI DUNG 3
+1. Sơ đồ cấu trúc các trang (Sitemap)
+Hệ thống web sẽ được cấu trúc thành các trang sau:
+* Trang chủ giới thiệu (Landing Page) - Trước khi đăng nhập.
+* Trang Tổng quan cá nhân (Dashboard) - Sau khi đăng nhập.
+* Trang Không gian làm việc (Workspace - Giao diện Kanban).
+* Trang Lịch nhóm (Calendar).
+* Trang Quản lý thành viên & Phân quyền (Members & Settings).
+* Trang Báo cáo & Thống kê (Analytics).
+* Trang Cài đặt tài khoản cá nhân (Profile Settings).
+2. Mô tả chi tiết từng trang, chức năng và cách hoạt động
+2.1. Trang 1: Trang chủ giới thiệu (Landing Page)
+2.1.1. UI layout: Giao diện được chia thành 4 khối (Section) chính:
+* Khối 1: Thanh điều hướng (Header Navigation Bar): Cố định ở đầu trang.
+* Bên trái: Tên website - Tính năng - Về chúng tôi - Hướng dẫn. 
+* Bên phải: Đăng nhập/Đăng ký
+* Khối 2: Khu vực chính (Hero Section):
+* Bên trái: Slogan của website
+* Bên phải: Hình ảnh minh họa các sinh viên đang vui vẻ làm việc cùng nhau xung quanh một chiếc máy tính.
+* Khối 3: Giới thiệu các tính năng cốt lõi (Features Highlight): Hiển thị dưới dạng các thẻ giới thiệu ngắn gọn 3-4 tính năng vượt trội nhất
+* Khối 4: Chân trang (Footer): Chứa thông tin bản quyền của nhóm phát triển, thông tin liên hệ và liên kết đến fanpage/email hỗ trợ sinh viên.
+2.1.2. Mô tả chức năng:
+1. Đăng nhập nhanh bằng tài khoản Google (Dành cho thành viên đã có tài khoản)
+* Vị trí tương tác: Nút "Đăng nhập" trên thanh Header
+* Thao tác thực hiện:
+* Sinh viên click vào nút "Đăng nhập".
+* Hệ thống hiển thị một cửa sổ bật lên (Pop-up Modal Đăng nhập). Tại đây có tùy chọn: "Đăng nhập bằng tài khoản Google trường/cá nhân".
+* Sinh viên click vào nút biểu tượng Google.
+* Trình duyệt tự động mở ra cửa sổ xác thực quen thuộc của Google (Google Accounts OAuth), sinh viên chọn email của mình và nhập mật khẩu
+⇒ Sau khi Google xác thực thành công, cửa sổ đóng lại. Website tự động chuyển hướng toàn bộ màn hình sang Trang 2: Dashboard
+2. Đăng ký tài khoản mới (Dành cho sinh viên lần đầu sử dụng)
+* Vị trí tương tác: Nút "Đăng ký" trên thanh Header.
+* Thao tác thực hiện:
+* Sinh viên click vào nút "Đăng ký".
+* Hệ thống hiển thị một cửa sổ bật lên (Pop-up Form Đăng ký). Tại đây, hệ thống yêu cầu nhập các thông tin cơ bản: Họ và tên, Email (khuyến khích Email trường), Mật khẩu, Nhập lại mật khẩu,..
+* Sinh viên điền đầy đủ thông tin và tích chọn "Tôi đồng ý với điều khoản sử dụng", sau đó bấm nút "Tạo tài khoản".
+* Hệ thống kiểm tra tính hợp lệ (Validate): Nếu trùng Email hoặc mật khẩu không khớp sẽ báo đỏ. Nếu hợp lệ, hệ thống gửi 1 mã OTP về Email để xác nhận.
+* Sinh viên nhập mã OTP vào ô xác thực trên màn hình rồi bấm "Xác nhận".
+* Hệ thống hiển thị thông báo “Đăng ký thành công!” sau đó tự động chuyển hướng người dùng vào Trang thiết lập hồ sơ: Yêu cầu chọn Trường, Mã SV, Chuyên ngành, Cập nhật Ảnh đại diện) 
+⇒ Hoàn tất sẽ chuyển hướng giao diện sang trang 2: Dashboard.
+2.2. Trang 2: Trang Tổng quan cá nhân (Dashboard)
+2.2.1. UI layout:
+Giao diện Dashboard áp dụng bố cục Sidebar cố định bên trái (Left Sidebar) kết hợp Nội dung chính bên phải (Main Content). Đây là cấu trúc chuẩn giúp sinh viên dễ dàng chuyển đổi qua lại giữa các không gian làm việc.
+a. Sidebar Cố định (Cột bên trái - chiếm 20% chiều rộng)
+* Phía trên: Logo website + Tên dự án.
+* Giữa: Menu điều hướng nhanh bằng các biểu tượng trực quan:
+* Tổng quan (Dashboard)
+* Workspace và danh sách các Workspace (Không gian nhóm) mà sinh viên này đang tham gia. Click vào tên nhóm nào sẽ dẫn vào phòng làm việc của nhóm đó.
+* Dưới: Cài đặt tài khoản
+b. Vùng Nội dung chính (Vùng bên phải - chiếm 80% chiều rộng): Được chia thành 3 khu vực chức năng rõ rệt từ trên xuống dưới:
+* Thanh công cụ đỉnh (Top Bar):
+   * Bên trái: Lời chào cá nhân hóa: “Chào mừng quay trở lại, <Tên sinh viên>!”.[a]
+   * Bên phải: Biểu tượng Quả chuông thông báo (có chấm đỏ hiển thị số lượng thông báo mới) và Avatar của sinh viên.
+* Thao tác: "+ Tạo Không gian làm việc mới" và "Tham gia nhóm bằng mã hoặc đường liên kết".
+* Thống kê tiến độ cá nhân: gồm 3 khối thẻ nhỏ nằm ngang: Đang làm, Sắp đến hạn (trong 24h), Đã hoàn thành.
+* Danh sách Nhiệm vụ cá nhân (My Tasks):
+   * Một bảng danh sách hiển thị toàn bộ các việc được giao cho sinh viên này, lấy dữ liệu chéo từ tất cả các Workspace.
+   * Mỗi dòng công việc bao gồm: Tên Task, Tên nhóm môn học, Mức độ ưu tiên (Thấp/Trung bình/Cao), và Ngày đến hạn (Deadline)
+2.2.2. Mô tả chức năng:
+1. Tạo mới hoặc Tham gia một Không gian làm việc (Workspace)
+* Vị trí tương tác: Nút "+ Workspace mới" hoặc "Tham gia nhóm bằng mã hoặc đường liên kết" ở khu vực tiện ích nhanh.
+* Thao tác thực hiện:
+* Tạo mới: Hệ thống hiển thị một Cửa sổ Pop-up Modal → Sinh viên nhập Tên nhóm và Mô tả → Nhấn nút "Khởi tạo".
+* Tham gia nhóm bằng mã hoặc đường liên kết: Hệ thống hiển thị một cửa sổ Pop-up → Sinh viên dán mã code hoặc đường liên kết vào → Nhấn nút "Tham gia".
+⇒ Sau khi xử lý xong, hệ thống tạo dữ liệu và chuyển hướng đến Trang 3: Không gian làm việc (Workspace) của nhóm vừa tạo/vừa vào để bắt đầu làm việc. Tên nhóm mới cũng tự động xuất hiện ở thanh Sidebar bên trái.
+2. Truy cập vào một Workspace cụ thể 
+* Vị trí tương tác: Danh sách các Workspace nằm ở Sidebar bên trái.
+* Thao tác thực hiện: Sinh viên di chuột và click trực tiếp vào tên một nhóm cụ thể.
+⇒ Màn hình vùng nội dung chính bên phải sẽ thay đổi, tải dữ liệu riêng của nhóm đó và hiển thị Trang 3: Không gian làm việc. Thanh Sidebar bên trái vẫn giữ nguyên để sinh viên có thể nhảy sang nhóm khác bất cứ lúc nào.
+3. Xem và cập nhật nhanh một Nhiệm vụ cá nhân (My tasks)
+* Vị trí tương tác: Click vào một dòng công việc bất kỳ trong danh sách Nhiệm vụ cá nhân (My Tasks).
+* Thao tác thực hiện: 
+* Sinh viên click đúp vào dòng công việc cần xử lý
+* Hệ thống mở ra một cửa sổ Pop-up Chi tiết công việc (Task Detail) đè lên giao diện Dashboard. Tại đây sinh viên có thể xem mô tả file đính kèm, viết bình luận báo cáo tiến độ, chỉnh sửa trạng thái....
+* Nhấn nút "X" để đóng Pop-up, giao diện trở về màn hình Dashboard hiện tại, danh sách công việc tự động cập nhật.
+4. Kiểm tra và xử lý thông báo (Notification)
+* Vị trí tương tác: Biểu tượng Quả chuông thông báo ở góc trên bên phải.
+* Thao tác thực hiện: 
+* Sinh viên click vào Quả chuông.
+* Một menu thả xuống (Dropdown Menu) xuất hiện ngay dưới quả chuông hiển thị danh sách các thông báo mới nhất (Ví dụ: "Linh đã nhắc đến bạn trong Task Thiết kế UI", "Task Báo cáo Triết sắp hết hạn").
+* Sinh viên click vào một thông báo cụ thể → Tự động đóng menu thả xuống và dẫn thẳng sinh viên đến vị trí của công việc đó.
+2.3. Trang 3: Không gian làm việc (Workspace)
+2.3.1. UI layout
+Giao diện giữ nguyên thanh Sidebar cố định bên trái của hệ thống để chuyển nhóm nhanh. Vùng nội dung chính bên phải (chiếm 80%) được thiết kế theo mô hình Bảng Kanban chuẩn với các khu vực: 
+* Thanh tiêu đề Workspace (Workspace Header Area):
+* Bên trái: Tên dự án hiện tại và menu chuyển đổi chế độ xem (Bảng Kanban / Lịch nhóm). 
+* Bên phải: Cụm danh sách Avatar của các thành viên, nút "+ Mời bạn" và nút "Báo cáo" để xem nhanh hiệu suất nhóm.
+* Thanh bộ lọc nhanh (Toolbar): Ô tìm kiếm tên Task và bộ lọc công việc theo độ ưu tiên hoặc theo người được giao.
+* Khu vực Bảng Kanban (Main Kanban Board): Chia làm 3 cột trạng thái cố định:
+* Cần làm (To-do): Nơi chứa các task mới được tạo, có nút + ở đầu cột để thêm nhanh việc.
+* Đang làm (In Progress): Nơi chứa các công việc đang được triển khai.
+* Hoàn thành (Done): Nơi chứa các việc đã làm xong (có tích xanh)
+⇒ Mỗi thẻ Task (Task Card) hiển thị: Tên việc, ngày Deadline, Tag màu độ ưu tiên và Avatar người phụ trách
+2.3.2. Mô tả chức năng:
+1. Thêm mới một Nhiệm vụ (New Task)
+* Vị trí tương tác: Nút [+] ở đầu cột "Cần làm (To-do)".
+* Thao tác thực hiện:
+* Người dùng bấm vào nút [+]. Một ô nhập liệu nhỏ xuất hiện ngay tại đầu cột.
+* Nhập nhanh tên công việc (Ví dụ: "Thiết kế UI Trang chủ") và ấn phím Enter.
+* Thẻ task mới được khởi tạo ở trạng thái trống (chưa có deadline, trạng thái, người làm).
+* Thẻ task xuất hiện ở vị trí đầu tiên của cột To-do. Hệ thống tự động kích hoạt cửa sổ pop-up “Task detail” để người dùng bổ sung thông tin sâu hơn.
+2. Cập nhật trạng thái công việc bằng Kéo - Thả (Drag & Drop Task)
+* Vị trí tương tác: Bất kỳ thẻ Task nào trên bảng.
+* Thao tác thực hiện:
+* Sinh viên nhấn giữ chuột trái vào thẻ Task muốn cập nhật
+* Kéo thẻ đó di chuyển ngang qua cột trạng thái mới (Ví dụ: Từ Đang làm sang Hoàn thành).
+* Thả chuột để "thả" thẻ vào cột.
+3. Chỉnh sửa chi tiết Nhiệm vụ (Task Detail)
+* Vị trí tương tác: Click đúp chuột vào một thẻ Task bất kỳ.
+* Thao tác thực hiện: Sinh viên click vào thẻ Task, một Cửa sổ lớn (Pop-up Modal) hiện lên ở giữa màn hình. Tại đây, người dùng có thể thực hiện:
+* Giao việc (Assignee): Bấm vào ô thành viên → Hiện ra danh sách thành viên trong nhóm → Chọn người phụ trách.
+* Đặt Deadline: Bấm vào biểu tượng lịch  Hiện bảng chọn ngày giờ cụ thể.
+* Đính kèm: Tải tài liệu liên quan đến bài tập vào.
+* Bình luận (Comments): Gõ nội dung thảo luận dưới đáy Pop-up và nhấn "Gửi".
+* Khi bấm nút "Lưu" hoặc "X" để đóng Pop-up, các thông tin mới (Avatar người làm, ngày deadline) sẽ lập tức hiển thị ra ngoài mặt thẻ Task trên bảng Kanban.
+4. Mời thành viên mới vào Không gian nhóm
+* Vị trí tương tác: Nút "+ Mời bạn" trên thanh tiêu đề Workspace.
+* Thao tác thực hiện:
+* Sinh viên bấm nút “+ Mời bạn".
+* Một Pop-up nhỏ hiện ra chứa: một Đường link liên kết kèm một Mã Code gồm 6 ký tự (Ví dụ: X5R7T2).
+* Bấm vào nút "Sao chép sao chép nhanh" bên cạnh.
+* Hệ thống hiển thị thông báo ngắn “Đã sao chép vào bộ nhớ tạm”, sinh viên có thể gửi mã này cho bạn bè.
+2.4. Trang 4: Lịch nhóm (Calendar)
+2.4.1. UI layout
+Trang Lịch nhóm đồng bộ thanh Sidebar cố định bên trái. Vùng nội dung chính bên phải (80%) hiển thị một cuốn lịch kỹ thuật số với bố cục như sau: 
+* Thanh công cụ đỉnh Lịch (Calendar Header Toolbar):
+   * Bên trái: Cụm nút điều hướng thời gian ◀ (Quay lại tháng trước) và ▶ (Tới tháng sau) và text hiển thị thời gian hiện tại (Ví dụ: Tháng 05, 2026).
+   * Ở giữa: Cụm nút chuyển đổi chế độ xem nhanh: Tháng | Tuần | Ngày
+   * Bên phải: Bộ lọc thả xuống (Dropdown filter) cho phép chọn xem lịch deadline của "Tất cả thành viên" hoặc lọc riêng của từng người.
+* Lưới ô lịch (Calendar Grid):
+   * Chia thành 7 cột tương ứng từ Thứ Hai đến Chủ Nhật.
+   * Các ô ngày chứa số ngày. Nếu ngày đó có Task đến hạn, hệ thống sẽ hiển thị một Thanh ngang màu (Task Bar) chứa tên công việc. Màu của thanh ngang này trùng với màu của độ ưu tiên (Đỏ = Cao, Cam = Trung bình, Xanh = Thấp).
+2.4.2. Mô tả chức năng:
+1. Thay đổi chế độ hiển thị thời gian:
+* Vị trí tương tác: Cụm nút Tháng | Tuần | Ngày ở thanh công cụ.
+* Thao tác thực hiện: 
+* Mặc định hệ thống hiển thị chế độ Tháng để nhìn tổng quan. Sinh viên click chọn nút "Tuần" hoặc "Ngày".
+⇒ Lưới ô lịch lập tức thay đổi cấu trúc mà không cần tải lại trang. Tại Chế độ Tuần/Ngày: Giao diện chuyển thành một trục dọc chia theo các khung giờ (từ 00:00 đến 23:00). Các Task sẽ hiển thị chính xác tại khung giờ của Deadline
+2. Đổi deadline bằng cách Kéo - Thả (Drag & Drop Deadline)
+* Vị trí tương tác: Các thanh ngang công việc (Task Bar) nằm trên lưới lịch.
+* Thao tác thực hiện:
+* Sinh viên nhấn và giữ chuột trái vào thanh công việc
+* Kéo thanh đó di chuyển sang một ô ngày khác hoặc khung giờ khác
+* Thả chuột ra.
+⇒ Thanh công việc nằm cố định tại ô ngày mới. Khi quay lại chế độ Bảng Kanban, ngày hiển thị trên mặt thẻ cũng tự động chỉnh sửa mà không cần người dùng sửa thủ công.
+3. Sửa thông tin Task trực tiếp từ Lịch
+* Vị trí tương tác: Click chuột trực tiếp vào một thanh công việc (Task Bar) trên lịch.
+* Thao tác thực hiện: 
+* Sinh viên muốn xem chi tiết yêu cầu của công việc đó để làm bài nộp, tiến hành click vào tên Task trên ô lịch.
+* Giống như cơ chế ở trang Dashboard và Kanban, hệ thống hiển thị pop-up Chi tiết công việc (Task Detail).
+* Tại đây sinh viên có thể xem file tài liệu đính kèm, sửa mô tả, hoặc nộp link bài tập vào phần bình luận.
+⇒ Khi bấm "X" đóng Pop-up, người dùng quay lại giao diện Lịch hiện tại, thông tin công việc đã được cập nhật.
+2.5. Trang 5: Quản lý & Phân quyền (Members & Settings)
+(Chức năng này chỉ hiển thị và cho phép thao tác nếu người dùng hiện tại có vai trò là Trưởng nhóm).
+2.5.1. UI layout
+Trang Quản lý thành viên giữ nguyên thanh Sidebar cố định bên trái. Vùng nội dung chính bên phải (80%) được thiết kế sạch sẽ, tập trung vào danh sách nhân sự dưới dạng một bảng quản trị: 
+* Thanh công cụ hàng đầu (Top Control Bar): Thanh tìm kiếm nhanh thành viên theo Tên hoặc Mã số sinh viên (MSSV) để lọc dữ liệu.
+* Bảng danh sách nhân sự (Members Table):
+* Cột Thành viên: Hiển thị Avatar và Họ tên đầy đủ.
+* Cột Mã số sinh viên: Định danh sinh viên để tránh trùng tên và hỗ trợ việc xuất báo cáo cho giảng viên sau này.
+* Cột Vai trò: Hiển thị dưới dạng các Tag kèm Dropdown (Menu thả xuống).
+* Cột Hành động: Chứa các nút chức năng nhanh như thay đổi cài đặt hoặc nút loại bỏ thành viên.
+2.5.2. Mô tả chức năng
+1. Thay đổi vai trò và Phân quyền (Role Management)
+* Vị trí tương tác: Ô thả xuống (Dropdown menu) ở cột Vai trò (Role) của từng thành viên.
+* Thao tác thực hiện: 
+* Trưởng nhóm muốn đổi quyền của bạn Nguyễn Văn A, tiến hành click vào vai trò trên dòng của bạn đó. 
+* Hệ thống thả xuống một Menu gồm 3 lựa chọn quyền:
+* Trưởng nhóm (Leader): Có toàn quyền chỉnh sửa dự án, giao việc, xóa người.
+* Thành viên (Member): Được nhận việc, bình luận, kéo thả Kanban, cập nhật lịch.
+* Khách xem (Viewer): Chỉ được vào xem tiến độ, không được sửa đổi gì (Thường dùng để mời Giảng viên vào chấm bài hoặc giám sát công bằng).
+* Trưởng nhóm click chọn quyền mới (Ví dụ: Chuyển A lên làm Trưởng nhóm để cùng quản lý).
+⇒ Giao diện cập nhật ngay lập tức mà không cần tải lại trang. Tag vai trò của A đổi thành "Trưởng nhóm". Hệ thống tự động gửi một thông báo đẩy đến tài khoản của Linh: "Bạn đã được nâng quyền làm Trưởng nhóm bởi Nguyễn Văn B".
+2. Xóa thành viên ra khỏi nhóm (Remove Member)
+* Vị trí tương tác: Nút dấu X (hoặc biểu tượng Thùng rác) ở cột Hành động.
+* Thao tác thực hiện:
+* Trưởng nhóm click vào nút X trên dòng của thành viên cần xóa.
+* Hệ thống hiển thị một Pop-up Cảnh báo với nội dung: "Bạn có chắc chắn muốn xóa thành viên [Tên Sinh Viên] ra khỏi Không gian làm việc này không? Mọi dữ liệu công việc liên quan của thành viên này sẽ không thể hoàn tác."
+* Trưởng nhóm phải click chọn nút "Xác nhận xóa" màu đỏ để thực hiện (hoặc bấm "Hủy" để quay lại).
+⇒ Pop-up đóng lại. Dòng thông tin của thành viên đó biến mất khỏi bảng danh sách. Tại Bảng Kanban, tất cả các thẻ Task trước đó đang được giao cho thành viên bị xóa này sẽ tự động chuyển về trạng thái "Chưa có người phụ trách" (Unassigned).
+2.6. Trang 6: Báo cáo & Thống kê (Analytics)
+2.6.1. UI layout:
+Trang Báo cáo vẫn đồng bộ cấu trúc Sidebar cố định bên trái. Vùng nội dung chính bên phải (80%) được thiết kế theo dạng một trang Dashboard quản trị dữ liệu (Data Dashboard) với các biểu đồ trực quan, chia làm 2 phân khu chính: 
+* Phần 1: Tiến độ tổng thể dự án (Project Health):
+* Bên trái: Biểu đồ hình tròn (Pie Chart) thể hiện tỷ lệ % trạng thái công việc của toàn bộ nhóm.
+* Bên phải: Khối text tổng hợp số lượng task cụ thể (Tổng số task, số việc đúng hạn, số việc bị overload trễ hạn).
+* Phần 2: Bảng hiệu suất cá nhân & Đánh giá ngang hàng (Peer Review Table):
+* Một bảng dữ liệu hiển thị chi tiết số liệu của từng người.
+* Cột Đóng góp (%): Hiển thị dưới dạng thanh tiến độ màu (Progress Bar) tự động tính toán dựa trên khối lượng công việc họ hoàn thành so với tổng thể.
+* Cột Peer Review: Chứa các nút hành động để thành viên chấm điểm lẫn nhau.
+2.6.2. Mô tả chức năng:
+1. Đánh giá thành viên (Submit Peer Review)
+* Vị trí tương tác: Nút "Đánh giá thành viên" ở cột cuối cùng của bảng danh sách.
+* Thao tác thực hiện:
+* Sinh viên muốn đánh giá mức độ tích cực của bạn Nguyễn Văn A, click vào nút "Đánh giá thành viên trên thanh của A.
+* Hệ thống hiển thị một Pop-up Form Đánh giá ẩn danh. Form này bao gồm:
+      * Thang điểm slide (từ 1 đến 5) cho các tiêu chí: Độ hoàn thiện bài tập, Đúng hạn, Tinh thần phối hợp.
+      * Một ô văn bản (Text area) để viết nhận xét chi tiết: "A làm slide rất đẹp nhưng phản hồi tin nhắn nhóm hơi chậm".
+      * Dòng cam kết bảo mật: "Đánh giá của bạn sẽ được ẩn danh, hệ thống chỉ tính điểm trung bình hiển thị cho trưởng nhóm”
+* Sau khi điền xong thông tin, bấm nút "Gửi đánh giá".
+⇒ Pop-up đóng lại, quay về giao diện chính. Tại dòng của Linh, nút "Đánh giá thành viên" chuyển thành "Đã đánh giá".
+2.7. Trang 7: Cài đặt tài khoản cá nhân (Profile Settings):
+2.7.1. UI layout
+Trang Cài đặt tài khoản giữ nguyên thanh Sidebar cố định bên trái để người dùng có thể quay lại Dashboard bất cứ lúc nào. Vùng nội dung chính bên phải (80%) hiển thị Thông tin cá nhân: Nơi thay đổi ảnh đại diện, họ tên, email, trường, chuyên ngành, mã sv và mật khẩu.
+2.7.2. Mô tả chức năng
+Cập nhật Thông tin cá nhân & Đổi mật khẩu:
+* Vị trí tương tác: Khu vực Form nhập liệu trong Tab "Thông tin cá nhân".
+* Thao tác thực hiện:
+* “Đổi ảnh đại diện” → Hệ thống mở cửa sổ chọn file từ máy tính, sinh viên chọn ảnh và bấm Open.
+* Sinh viên chỉnh sửa lại Họ tên, trường, ngành, mã sinh viên ở menu thả xuống.
+* Đổi mật khẩu: sinh viên điền đầy đủ 3 ô: Mật khẩu cũ, Mật khẩu mới, Nhập lại mật khẩu mới.
+* Bấm nút "LƯU THAY ĐỔI" ở góc dưới
+⇒ Hệ thống tiến hành xác thực dữ liệu. Nếu các thông tin hợp lệ, hệ thống hiển thị “Cập nhật tài khoản thành công!” và các thông tin đã được cập nhật.
+
+
+[a]Bỏ bớt mấy chi tiết nhỏ này để giao diện tối giản dễ tiếp cận thôi hen, cầu kỳ cho des quá
